@@ -1,0 +1,8 @@
+Flask
+tensorflow
+PyMuPDF
+pytesseract
+numpy<2.3
+PyJWT
+Pillow
+reportlab
